@@ -1,7 +1,14 @@
 # Cainari Store
 
-Android apps by Cainari Factory. No ads.
+### Simple Apps. Easy to Use.
 
-👉 [Download apps](https://github.com/Cainari-Factory/cainari-store/releases)
+Discover Android apps made by **Cainari Factory**.
 
+✨ Simple & Easy  
+⚙️ Made for You  
+✓ Tested by Our Lab & Volunteers  
+
+👉 [Download Apps](https://github.com/Cainari-Factory/cainari-store/releases)
+
+---
 © Cainari Factory
