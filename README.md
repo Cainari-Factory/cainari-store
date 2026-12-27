@@ -16,9 +16,7 @@ Discover official Android apps made by **Cainari Factory**.
       <b>Kinder Browser</b> &nbsp; <code>v1.2.1</code><br>
       Simple, safe family browser for Android designed for kids and parents.<br>
       <sub>✦ SafeSearch &nbsp; ✦ Family Filter &nbsp; ✦ No Ads &nbsp; ✦ No Trackers</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk">
-        <img src="https://img.shields.io/badge/Download_APK-v1.2.1-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Kinder Browser" />
-      </a>
+      <a href="https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk"><b>⬇ Download APK (v1.2.1)</b></a>
     </td>
   </tr>
   <tr>
@@ -29,9 +27,7 @@ Discover official Android apps made by **Cainari Factory**.
       <b>Fine Music Player</b> &nbsp; <code>v1.0</code><br>
       Clean, lightweight offline music player for Android.<br>
       <sub>✦ No Ads &nbsp; ✦ No Trackers &nbsp; ✦ Plays local music</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/cainari-store/releases/download/fine-music-player-v1.0/app-debug.apk">
-        <img src="https://img.shields.io/badge/Download_APK-v1.0-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download Fine Music Player" />
-      </a>
+      <a href="https://github.com/Cainari-Factory/cainari-store/releases/download/fine-music-player-v1.0/app-debug.apk"><b>⬇ Download APK (v1.0)</b></a>
     </td>
   </tr>
 </table>
