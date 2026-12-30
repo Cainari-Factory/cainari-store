@@ -28,7 +28,7 @@ Discover Android applications developed and maintained by **Cainari Factory**.
       <strong>Fine Music Player</strong> &nbsp; <code>v2.0.0 · Preview 216</code><br>
       A native Android music player for your personal music library, with a modern interface and practical playback tools.<br>
       <sub>Local music · Playlists · Favorites · Queue · Equalizer · WAV ringtone creation · No ads</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0/app-debug.apk"><strong>Download APK · v2.0.0</strong></a>
+      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0-preview.216/app-debug.apk"><strong>Download APK · v2.0.0</strong></a>
       &nbsp;·&nbsp;
       <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/tag/v2.0.0-preview.216">Release notes &amp; details</a>
     </td>
