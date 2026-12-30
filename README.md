@@ -28,7 +28,7 @@ Discover Android applications developed and maintained by **Cainari Factory**.
       <strong>Fine Music Player</strong> &nbsp; <code>v2.0.0 · Preview 216</code><br>
       A native Android music player for your personal music library, with a modern interface and practical playback tools.<br>
       <sub>Local music · Playlists · Favorites · Queue · Equalizer · WAV ringtone creation · No ads</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0-preview.216/app-debug.apk"><strong>Download APK · v2.0.0 Preview 216</strong></a>
+      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0/app-debug.apk"><strong>Download APK · v2.0.0</strong></a>
       &nbsp;·&nbsp;
       <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/tag/v2.0.0-preview.216">Release notes &amp; details</a>
     </td>
@@ -51,7 +51,7 @@ Fine Music Player is built with Kotlin, Jetpack Compose, Material 3, and Android
 - Interface languages: English, Russian, Romanian, and Italian; the app follows the Android system language.
 - Minimum supported Android version: Android 8.0 (API 26).
 
-The current v2.0.0 listing is a **preview build**. Features and compatibility may change before a stable release. Audio format support depends on Android and the codecs available on the device.
+Fine Music Player 2.0.0 is presented as the stable release. Audio format support depends on Android and the codecs available on the device.
 
 Project source: [Cainari-Factory/Fine-Music-Player](https://github.com/Cainari-Factory/Fine-Music-Player)  
 Privacy information: [Fine Music Player Privacy Policy](https://github.com/Cainari-Factory/Fine-Music-Player/blob/main/PRIVACY.md)
