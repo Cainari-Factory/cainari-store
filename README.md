@@ -10,10 +10,9 @@ Cainari Store is the download hub for Android apps made by **Cainari Factory**. 
 
 <img src="https://raw.githubusercontent.com/Cainari-Factory/cainari-store/f8b88013178c7de400a87ac66b89808e4fc427d2/kinder-browser.png" width="88" height="88" alt="Kinder Browser app icon" align="right" />
 
-A lightweight Android web browser designed around clarity, convenience, and straightforward everyday use. Kinder Browser features a clean, easy-to-navigate interface, quick access to YouTube and Wikipedia, and a choice of Google or Bing for web searches. Essential browsing tools—including tabs, bookmarks, and browsing history—are readily accessible without unnecessary complexity.
+A simple, modern browser for Android, designed to make everyday browsing clear and convenient. Enjoy a clean interface, intuitive navigation, and quick access to YouTube and Wikipedia. Choose Google or Bing for web searches, and keep your browsing organised with tabs, bookmarks, and history.
 
-**Version:** 1.2.1  
-**Features:** Clean, intuitive interface · Direct YouTube and Wikipedia shortcuts · Google and Bing search · Android-managed DNS · No built-in DNS filtering or ad blocking
+**Version:** 1.2.1
 
 [Download Kinder Browser APK](https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk)
 
