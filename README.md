@@ -2,21 +2,9 @@
 
 **Simple apps. Thoughtful experiences.**
 
-Cainari Store is the download hub for Android apps made by **Cainari Factory**. Download links below point to APK files published in the projects' GitHub Releases.
+Cainari Store is the download hub for Android apps made by **Cainari Factory**. Download links point to APK files published in the projects' GitHub Releases.
 
 ## Android apps
-
-### Kinder Browser
-
-<img src="https://raw.githubusercontent.com/Cainari-Factory/cainari-store/f8b88013178c7de400a87ac66b89808e4fc427d2/kinder-browser.png" width="88" height="88" alt="Kinder Browser app icon" align="right" />
-
-A simple, modern browser for Android, designed to make everyday browsing clear and convenient. Enjoy a clean interface, intuitive navigation, and quick access to YouTube and Wikipedia. Choose Google or Bing for web searches, and keep your browsing organised with tabs, bookmarks, and history.
-
-**Version:** 1.2.1
-
-[Download Kinder Browser APK](https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk)
-
-<br clear="right" />
 
 ### Fine Music Player
 
