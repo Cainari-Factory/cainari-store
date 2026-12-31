@@ -8,7 +8,7 @@ Cainari Store is the download hub for Android apps made by **Cainari Factory**. 
 
 ### Kinder Browser
 
-<img src="kinder-browser.png" width="88" height="88" alt="Kinder Browser app icon" align="right" />
+<img src="https://raw.githubusercontent.com/Cainari-Factory/cainari-store/f8b88013178c7de400a87ac66b89808e4fc427d2/kinder-browser.png" width="88" height="88" alt="Kinder Browser app icon" align="right" />
 
 A family-focused Android browser with simple controls and safer browsing tools.
 
