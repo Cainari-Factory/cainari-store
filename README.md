@@ -2,59 +2,35 @@
 
 **Simple apps. Thoughtful experiences.**
 
-Discover Android applications developed and maintained by **Cainari Factory**.
+Cainari Store is the download hub for Android apps made by **Cainari Factory**. Download links below point to APK files published in the projects' GitHub Releases.
 
----
+## Android apps
 
-## Featured apps
+### Kinder Browser
 
-<table>
-  <tr>
-    <td width="90" align="center">
-      <img src="kinder-browser.png" width="72" height="72" alt="Kinder Browser" />
-    </td>
-    <td>
-      <strong>Kinder Browser</strong> &nbsp; <code>v1.2.1</code><br>
-      A family-focused browser for Android, designed with simple controls and safer browsing tools.<br>
-      <sub>SafeSearch · Family filter · No ads · No trackers</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk"><strong>Download APK · v1.2.1</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="90" align="center">
-      <img src="fine-music-player.png" width="72" height="72" alt="Fine Music Player" />
-    </td>
-    <td>
-      <strong>Fine Music Player</strong> &nbsp; <code>v2.0.0 · Preview 216</code><br>
-      A native Android music player for your personal music library, with a modern interface and practical playback tools.<br>
-      <sub>Local music · Playlists · Favorites · Queue · Equalizer · WAV ringtone creation · No ads</sub><br><br>
-      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0-preview.216/app-debug.apk"><strong>Download APK · v2.0.0</strong></a>
-      &nbsp;·&nbsp;
-      <a href="https://github.com/Cainari-Factory/Fine-Music-Player/releases/tag/v2.0.0-preview.216">Release notes &amp; details</a>
-    </td>
-  </tr>
-</table>
+<img src="kinder-browser.png" width="88" height="88" alt="Kinder Browser app icon" align="right" />
 
----
+A family-focused Android browser with simple controls and safer browsing tools.
 
-## Fine Music Player
+**Version:** 1.2.1  
+**Highlights:** SafeSearch · Family filter · No ads · No trackers
 
-Fine Music Player is built with Kotlin, Jetpack Compose, Material 3, and AndroidX Media3.
+[Download Kinder Browser APK](https://github.com/Cainari-Factory/cainari-store/releases/download/kinder-browser-v1.2.1/app-arm64-v8a-release.apk)
 
-**Highlights**
-- Browse and organise music stored on your Android device.
-- Manage playlists, favorites, and the playback queue.
-- Control playback with play/pause, previous/next, shuffle, and repeat.
-- Use the equalizer where supported by the device.
-- Create and export a WAV ringtone from a selected audio segment.
-- Continue playback in the background using Android media-session controls.
-- Interface languages: English, Russian, Romanian, and Italian; the app follows the Android system language.
-- Minimum supported Android version: Android 8.0 (API 26).
+<br clear="right" />
 
-Fine Music Player 2.0.0 is presented as the stable release. Audio format support depends on Android and the codecs available on the device.
+### Fine Music Player
 
-Project source: [Cainari-Factory/Fine-Music-Player](https://github.com/Cainari-Factory/Fine-Music-Player)  
-Privacy information: [Fine Music Player Privacy Policy](https://github.com/Cainari-Factory/Fine-Music-Player/blob/main/PRIVACY.md)
+<img src="fine-music-player.png" width="88" height="88" alt="Fine Music Player app icon" align="right" />
+
+A native Android music player for your personal music library, built with Kotlin, Jetpack Compose, Material 3, and AndroidX Media3.
+
+**Version:** 2.0.0 · Preview 216  
+**Highlights:** Local music · Playlists · Favorites · Playback queue · Equalizer · WAV ringtone creation · No ads
+
+[Download Fine Music Player preview APK](https://github.com/Cainari-Factory/Fine-Music-Player/releases/download/v2.0.0-preview.216/app-debug.apk) · [Preview notes and other files](https://github.com/Cainari-Factory/Fine-Music-Player/releases/tag/v2.0.0-preview.216)
+
+The latest v2.0.0 package is a preview build. The stable release remains [Fine Music Player 1.3.0](https://github.com/Cainari-Factory/Fine-Music-Player/releases/tag/v1.3.0). Audio format support depends on Android and the codecs available on the device.
 
 ## Installing an APK
 
@@ -62,14 +38,16 @@ Privacy information: [Fine Music Player Privacy Policy](https://github.com/Caina
 2. Download the APK to your Android device.
 3. Open the downloaded file and follow Android's installation prompts.
 
-Only install APKs from sources you trust. Android may ask you to confirm that you want to install an app from the browser or file manager you used to download it.
+Android may ask you to allow installs from the browser or file manager you used to download the APK. Only install packages from sources you trust.
 
-## Updates and support
+## Privacy and source
 
-- Browse available packages on the [Cainari Store releases page](https://github.com/Cainari-Factory/cainari-store/releases).
-- Check Fine Music Player updates in its [releases](https://github.com/Cainari-Factory/Fine-Music-Player/releases).
-- Report Fine Music Player issues in [GitHub Issues](https://github.com/Cainari-Factory/Fine-Music-Player/issues).
+- [Cainari Store privacy information](PRIVACY.md)
+- [Fine Music Player privacy policy](https://github.com/Cainari-Factory/Fine-Music-Player/blob/main/PRIVACY.md)
+- [Fine Music Player source code](https://github.com/Cainari-Factory/Fine-Music-Player)
+- [Fine Music Player issues and support](https://github.com/Cainari-Factory/Fine-Music-Player/issues)
+- [All Cainari Store releases](https://github.com/Cainari-Factory/cainari-store/releases)
 
----
+## License
 
-© Cainari Factory. All rights reserved.
+© Cainari Factory. All rights reserved. See [LICENSE](LICENSE).
