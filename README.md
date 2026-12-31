@@ -21,7 +21,7 @@ A family-focused Android browser with simple controls and safer browsing tools.
 
 ### Fine Music Player
 
-<img src="fine-music-player.png" width="88" height="88" alt="Fine Music Player app icon" align="right" />
+<img src="fine-music-player-icon-v2.png" width="88" height="88" alt="Fine Music Player app icon" align="right" />
 
 A native Android music player for your personal music library, built with Kotlin, Jetpack Compose, Material 3, and AndroidX Media3.
 
